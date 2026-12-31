@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <!-- Set this to your game folder, or pass -p:GameDir="..." -->
+    <GameDir Condition="'$(GameDir)' == ''">C:\Games\Granny Forsaken 1.6.5</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)\MelonLoader\net6\*.dll" Private="false" />
+    <Reference Include="$(GameDir)\MelonLoader\Il2CppAssemblies\Assembly-CSharp.dll;$(GameDir)\MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll;$(GameDir)\MelonLoader\Il2CppAssemblies\UnityEngine.*.dll" Private="false" />
+  </ItemGroup>
+</Project>
