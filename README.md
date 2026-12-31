@@ -38,6 +38,8 @@ You need the .NET SDK and a game folder where MelonLoader has run once.
 
 The DLL is written to `bin/Release/net6.0/`.
 
+Game: https://gamejolt.com/games/Grannyforsaken/1129444
+
 ## License
 
 MIT
